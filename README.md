@@ -22,6 +22,20 @@ It combines cryptographic signatures, append-only Merkle logs, independently ver
 
 ---
 
+### 🎛️ [Switchboard](https://github.com/jagottsicher/switchboard)
+
+**Control room for coding agents in GNU screen sessions: see their status, peek at their screens, send input and attach when needed.**
+
+Switchboard helps you to orchestrate your agents running on GNU screens:
+
+> **Detach, never quit — and still know what every agent is doing.**
+
+One TUI for all your agents: status, live screens, input and dialog answers. Across hosts, with agent teams and SSH guest access per session. No daemon required, optional services when you want them.
+
+**Go · TUI · GNU screen · POSIX · Terminal Engineering**
+
+---
+
 ### 🖥️ [Breakthrough](https://github.com/jagottsicher/breakthrough)
 
 **A powerful terminal-native file manager and workspace for Linux and POSIX systems.**
